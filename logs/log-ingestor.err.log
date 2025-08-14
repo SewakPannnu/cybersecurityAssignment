@@ -1,0 +1,13 @@
+2025/08/14 11:13:46 Waiting for Elasticsearch to be fully ready...
+2025/08/14 11:13:51 Error connecting to Elasticsearch: dial tcp 172.18.0.2:9200: connect: connection refused
+2025/08/14 11:13:52 Waiting for Elasticsearch to be fully ready...
+2025/08/14 11:13:57 Error connecting to Elasticsearch: dial tcp 172.18.0.2:9200: connect: connection refused
+2025/08/14 11:13:59 Waiting for Elasticsearch to be fully ready...
+2025/08/14 11:14:04 Successfully connected to Elasticsearch
+2025/08/14 11:14:04 LogIngestor service started successfully
+2025/08/14 11:14:04 Listening on logs.create, logs.getAll, logs.getById & logs.search.
+2025/08/14 11:14:04 Get message processor started
+2025/08/14 11:14:04 Create message processor started
+2025/08/14 11:16:16 Successfully pushed log 20250814111615-000001-786f270f to ThreatAnalyzer for analysis
+2025/08/14 11:16:17 Successfully pushed log 20250814111617-000002-b64f0ce4 to ThreatAnalyzer for analysis
+2025/08/14 11:16:19 Successfully pushed log 20250814111619-000003-6a4d4728 to ThreatAnalyzer for analysis

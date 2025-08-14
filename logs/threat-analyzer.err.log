@@ -1,0 +1,127 @@
+2025/08/14 11:13:46 DEBUG: ThreatAnalyzer service starting...
+2025/08/14 11:13:46 DEBUG: Elasticsearch client created successfully
+2025/08/14 11:13:46 DEBUG: Waiting for Elasticsearch to be fully ready...
+2025/08/14 11:13:51 Error connecting to Elasticsearch: dial tcp 172.18.0.2:9200: connect: connection refused
+2025/08/14 11:13:52 DEBUG: ThreatAnalyzer service starting...
+2025/08/14 11:13:52 DEBUG: Elasticsearch client created successfully
+2025/08/14 11:13:52 DEBUG: Waiting for Elasticsearch to be fully ready...
+2025/08/14 11:13:57 Error connecting to Elasticsearch: dial tcp 172.18.0.2:9200: connect: connection refused
+2025/08/14 11:13:59 DEBUG: ThreatAnalyzer service starting...
+2025/08/14 11:13:59 DEBUG: Elasticsearch client created successfully
+2025/08/14 11:13:59 DEBUG: Waiting for Elasticsearch to be fully ready...
+2025/08/14 11:14:04 Successfully connected to Elasticsearch
+2025/08/14 11:14:04 DEBUG: Connecting to NATS...
+2025/08/14 11:14:04 DEBUG: Successfully connected to NATS
+2025/08/14 11:14:04 DEBUG: Starting log.analyse message processor...
+2025/08/14 11:14:04 DEBUG: Starting threat get message processor...
+2025/08/14 11:14:04 DEBUG: Starting new.analyze message processor...
+2025/08/14 11:14:04 ThreatAnalyzer service started successfully
+2025/08/14 11:14:04 Listening on log.analyse, threats.getAll, threats.getById, threats.search & new.analyze.
+2025/08/14 11:14:04 DEBUG: Main goroutine waiting indefinitely...
+2025/08/14 11:14:04 Threat get message processor started
+2025/08/14 11:14:04 Analyse message processor started
+2025/08/14 11:14:04 DEBUG: Successfully subscribed to log.analyse
+2025/08/14 11:14:04 New analyze message processor started
+2025/08/14 11:14:04 DEBUG: Successfully subscribed to new.analyze
+2025/08/14 11:14:34 === THREAT ANALYZER STATISTICS ===
+2025/08/14 11:14:34 Total Logs Received: 0
+2025/08/14 11:14:34 ==================================
+2025/08/14 11:15:04 === THREAT ANALYZER STATISTICS ===
+2025/08/14 11:15:04 Total Logs Received: 0
+2025/08/14 11:15:04 ==================================
+2025/08/14 11:15:34 === THREAT ANALYZER STATISTICS ===
+2025/08/14 11:15:34 Total Logs Received: 0
+2025/08/14 11:15:34 ==================================
+2025/08/14 11:16:04 === THREAT ANALYZER STATISTICS ===
+2025/08/14 11:16:04 Total Logs Received: 0
+2025/08/14 11:16:04 ==================================
+2025/08/14 11:16:16 DEBUG: Processing log.analyse message asynchronously: {"logId":"20250814111615-000001-786f270f","timestamp":"2025-03-25T21:00:00Z","userId":"rew","ipAddress":"192.8.1.0","action":"database_query"}
+2025/08/14 11:16:16 DEBUG: Successfully parsed log.analyse message - UserID: rew, Action: database_query, Timestamp: 2025-03-25T21:00:00Z
+2025/08/14 11:16:16 DEBUG: Running 6 threat detection functions for user: rew
+2025/08/14 11:16:16 DEBUG: Running threat detection function 1 for user: rew
+2025/08/14 11:16:16 DEBUG: detectBruteForceLoginWithFileAccess called for user: rew, action: database_query
+2025/08/14 11:16:16 DEBUG: Skipping brute force detection - action is database_query, not file_access
+2025/08/14 11:16:16 DEBUG: Running threat detection function 2 for user: rew
+2025/08/14 11:16:16 DEBUG: detectPrivilegeEscalation called for user: rew, action: database_query
+2025/08/14 11:16:16 DEBUG: Skipping privilege escalation detection - action is database_query, not login_failed
+2025/08/14 11:16:16 DEBUG: Running threat detection function 3 for user: rew
+2025/08/14 11:16:16 DEBUG: Running threat detection function 4 for user: rew
+2025/08/14 11:16:16 DEBUG: Running threat detection function 5 for user: rew
+2025/08/14 11:16:16 DEBUG: detectOffHoursFileAccess - UTC time: 2025-03-25T21:00:00Z, IST time: 2025-03-26 02:30:00, IST hour: 2
+2025/08/14 11:16:16 DEBUG: Running threat detection function 6 for user: rew
+2025/08/14 11:16:16 DEBUG: detectOffHoursDatabaseQuery - UTC time: 2025-03-25T21:00:00Z, IST time: 2025-03-26 02:30:00, IST hour: 2
+2025/08/14 11:16:16 DEBUG: Off-hours database query detected - IST hour: 2 (between 2 AM and 5 AM)
+2025/08/14 11:16:16 Off-hours database query threat detected and logged: 20250814111615-000001-786f270f
+2025/08/14 11:16:16 DEBUG: Completed threat analysis for user: rew
+2025/08/14 11:16:17 DEBUG: Processing log.analyse message asynchronously: {"logId":"20250814111617-000002-b64f0ce4","timestamp":"2025-03-25T21:00:00Z","userId":"rew","ipAddress":"192.8.1.0","action":"database_query"}
+2025/08/14 11:16:17 DEBUG: Successfully parsed log.analyse message - UserID: rew, Action: database_query, Timestamp: 2025-03-25T21:00:00Z
+2025/08/14 11:16:17 DEBUG: Running 6 threat detection functions for user: rew
+2025/08/14 11:16:17 DEBUG: Running threat detection function 1 for user: rew
+2025/08/14 11:16:17 DEBUG: detectBruteForceLoginWithFileAccess called for user: rew, action: database_query
+2025/08/14 11:16:17 DEBUG: Skipping brute force detection - action is database_query, not file_access
+2025/08/14 11:16:17 DEBUG: Running threat detection function 2 for user: rew
+2025/08/14 11:16:17 DEBUG: detectPrivilegeEscalation called for user: rew, action: database_query
+2025/08/14 11:16:17 DEBUG: Skipping privilege escalation detection - action is database_query, not login_failed
+2025/08/14 11:16:17 DEBUG: Running threat detection function 3 for user: rew
+2025/08/14 11:16:17 DEBUG: Running threat detection function 4 for user: rew
+2025/08/14 11:16:17 DEBUG: Running threat detection function 5 for user: rew
+2025/08/14 11:16:17 DEBUG: detectOffHoursFileAccess - UTC time: 2025-03-25T21:00:00Z, IST time: 2025-03-26 02:30:00, IST hour: 2
+2025/08/14 11:16:17 DEBUG: Running threat detection function 6 for user: rew
+2025/08/14 11:16:17 DEBUG: detectOffHoursDatabaseQuery - UTC time: 2025-03-25T21:00:00Z, IST time: 2025-03-26 02:30:00, IST hour: 2
+2025/08/14 11:16:17 DEBUG: Off-hours database query detected - IST hour: 2 (between 2 AM and 5 AM)
+2025/08/14 11:16:17 Off-hours database query threat detected and logged: 20250814111617-000002-b64f0ce4
+2025/08/14 11:16:17 DEBUG: Completed threat analysis for user: rew
+2025/08/14 11:16:19 DEBUG: Processing log.analyse message asynchronously: {"logId":"20250814111619-000003-6a4d4728","timestamp":"2025-03-25T21:00:00Z","userId":"rew","ipAddress":"192.8.1.0","action":"database_query"}
+2025/08/14 11:16:19 DEBUG: Successfully parsed log.analyse message - UserID: rew, Action: database_query, Timestamp: 2025-03-25T21:00:00Z
+2025/08/14 11:16:19 DEBUG: Running 6 threat detection functions for user: rew
+2025/08/14 11:16:19 DEBUG: Running threat detection function 1 for user: rew
+2025/08/14 11:16:19 DEBUG: detectBruteForceLoginWithFileAccess called for user: rew, action: database_query
+2025/08/14 11:16:19 DEBUG: Skipping brute force detection - action is database_query, not file_access
+2025/08/14 11:16:19 DEBUG: Running threat detection function 2 for user: rew
+2025/08/14 11:16:19 DEBUG: detectPrivilegeEscalation called for user: rew, action: database_query
+2025/08/14 11:16:19 DEBUG: Skipping privilege escalation detection - action is database_query, not login_failed
+2025/08/14 11:16:19 DEBUG: Running threat detection function 3 for user: rew
+2025/08/14 11:16:19 DEBUG: Running threat detection function 4 for user: rew
+2025/08/14 11:16:19 DEBUG: Running threat detection function 5 for user: rew
+2025/08/14 11:16:19 DEBUG: detectOffHoursFileAccess - UTC time: 2025-03-25T21:00:00Z, IST time: 2025-03-26 02:30:00, IST hour: 2
+2025/08/14 11:16:19 DEBUG: Running threat detection function 6 for user: rew
+2025/08/14 11:16:19 DEBUG: detectOffHoursDatabaseQuery - UTC time: 2025-03-25T21:00:00Z, IST time: 2025-03-26 02:30:00, IST hour: 2
+2025/08/14 11:16:19 DEBUG: Off-hours database query detected - IST hour: 2 (between 2 AM and 5 AM)
+2025/08/14 11:16:19 Off-hours database query threat detected and logged: 20250814111619-000003-6a4d4728
+2025/08/14 11:16:19 DEBUG: Completed threat analysis for user: rew
+2025/08/14 11:16:25 Received threats.getById message: {"type":"threats.getById","threatId":"20250814053710-000689-747d2487","limit":1,"offset":0}
+2025/08/14 11:16:25 Parsed request for threat ID: 20250814053710-000689-747d2487
+2025/08/14 11:16:25 Sending response for threat ID 20250814053710-000689-747d2487: {"status":"error","message":"Threat not found","limit":0,"offset":0,"timestamp":"2025-08-14T11:16:25.566971888Z"}
+2025/08/14 11:16:31 Received threats.getAll message: {"type":"threats.getAll","limit":10,"offset":0}
+2025/08/14 11:16:31 Parsed getAll request - Limit: 10, Offset: 0
+2025/08/14 11:16:31 Sending getAll response: {"status":"success","message":"Threats retrieved successfully","data":[{"id":"20250814111615-000001-786f270f","timestamp":"2025-03-25 21:00:00","user_id":"rew","ip_address":"192.8.1.0","action":"database_query","threat_type":"Insider Threat","severity":"Medium"},{"id":"20250814111617-000002-b64f0ce4","timestamp":"2025-03-25 21:00:00","user_id":"rew","ip_address":"192.8.1.0","action":"database_query","threat_type":"Insider Threat","severity":"Medium"},{"id":"20250814111619-000003-6a4d4728","timestamp":"2025-03-25 21:00:00","user_id":"rew","ip_address":"192.8.1.0","action":"database_query","threat_type":"Insider Threat","severity":"Medium"}],"total":3,"limit":10,"offset":0,"timestamp":"2025-08-14T11:16:31.262248368Z"}
+2025/08/14 11:16:34 === THREAT ANALYZER STATISTICS ===
+2025/08/14 11:16:34 Total Logs Received: 3
+2025/08/14 11:16:34 ==================================
+2025/08/14 11:17:04 === THREAT ANALYZER STATISTICS ===
+2025/08/14 11:17:04 Total Logs Received: 3
+2025/08/14 11:17:04 ==================================
+2025/08/14 11:17:34 === THREAT ANALYZER STATISTICS ===
+2025/08/14 11:17:34 Total Logs Received: 3
+2025/08/14 11:17:34 ==================================
+2025/08/14 11:18:04 === THREAT ANALYZER STATISTICS ===
+2025/08/14 11:18:04 Total Logs Received: 3
+2025/08/14 11:18:04 ==================================
+2025/08/14 11:18:34 === THREAT ANALYZER STATISTICS ===
+2025/08/14 11:18:34 Total Logs Received: 3
+2025/08/14 11:18:34 ==================================
+2025/08/14 11:19:04 === THREAT ANALYZER STATISTICS ===
+2025/08/14 11:19:04 Total Logs Received: 3
+2025/08/14 11:19:04 ==================================
+2025/08/14 11:19:34 === THREAT ANALYZER STATISTICS ===
+2025/08/14 11:19:34 Total Logs Received: 3
+2025/08/14 11:19:34 ==================================
+2025/08/14 11:20:04 === THREAT ANALYZER STATISTICS ===
+2025/08/14 11:20:04 Total Logs Received: 3
+2025/08/14 11:20:04 ==================================
+2025/08/14 11:20:34 === THREAT ANALYZER STATISTICS ===
+2025/08/14 11:20:34 Total Logs Received: 3
+2025/08/14 11:20:34 ==================================
+2025/08/14 11:21:04 === THREAT ANALYZER STATISTICS ===
+2025/08/14 11:21:04 Total Logs Received: 3
+2025/08/14 11:21:04 ==================================
